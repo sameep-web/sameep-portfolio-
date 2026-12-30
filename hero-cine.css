@@ -1,0 +1,42 @@
+/* Cinematic hero: movie-poster layout with a giant interactive name */
+.hero.cine{display:block;position:relative;overflow:hidden;isolation:isolate;padding:0;min-height:max(700px,calc(100svh - 86px));--mx:50%;--my:30%}
+.cine .hero-topline{position:absolute;top:26px;left:4vw;right:4vw;z-index:7}
+.cine .hero-kicker,.cine .hero-meta,.cine .scroll-cue,.cine .hero-bottom-note,.cine .hero-orbit,.cine .live-chip,.cine .live-ring{display:none}
+.cine-name{position:absolute;z-index:3;top:56px;left:0;right:0;display:flex;justify-content:center;font:400 min(31vw,42vh)/1 Anton,Impact,sans-serif}
+.cine-l{display:inline-block;cursor:pointer;opacity:0}
+.cine-l b{display:inline-block;font-weight:400;padding:0 .012em;color:#f5f4eb;transform-origin:50% 90%;transition:transform .6s cubic-bezier(.22,1.4,.36,1),color .3s ease}
+.cine.play .cine-l{animation:drop 1.1s cubic-bezier(.16,1,.3,1) calc(.25s + var(--i)*.09s) forwards;will-change:transform,opacity}
+@keyframes drop{from{opacity:0;transform:translate3d(0,.14em,0) scale(1.7)}to{opacity:1;transform:translate3d(0,0,0) scale(1)}}
+.cine-l:hover b,.cine-l.pop b{color:#cbff35;transform:translateY(-.1em) scale(1.22) rotate(-4deg);animation:bob 1.8s ease-in-out .5s infinite alternate}
+.cine-l:hover,.cine-l.pop{position:relative;z-index:2}
+@keyframes bob{to{translate:0 -.05em;rotate:6deg}}
+.cine .hero-visual{position:absolute;inset:0;min-height:0;z-index:4;pointer-events:none;perspective:none}
+.cine .hero-visual .live-hero{left:50%;top:auto;bottom:0;translate:-50% 0;width:min(700px,78vh,96vw)}
+.cine .hero-visual .live-hero canvas{bottom:0;left:4%;width:92%}
+.cine .hero-copy{position:absolute;inset:0;max-width:none;padding:0;z-index:6;pointer-events:none}
+.cine .hero-headline{position:absolute;left:4vw;bottom:48px;margin:0;font-size:clamp(22px,2.2vw,38px);line-height:1.02;text-shadow:0 2px 20px #000}
+.cine .hero-intro{position:absolute;right:4vw;bottom:118px;max-width:280px;margin:0;text-shadow:0 2px 12px #000}
+.cine .hero-actions{position:absolute;right:4vw;bottom:48px;margin:0;max-width:340px;justify-content:flex-end;pointer-events:auto}
+.cine-light{position:absolute;left:0;top:0;width:1040px;height:1040px;margin:-520px;z-index:0;pointer-events:none;background:radial-gradient(closest-side,#cbff3524,transparent);will-change:transform;transition:transform .5s cubic-bezier(.16,1,.3,1)}
+.cine-beam{position:absolute;z-index:0;left:50%;top:-20%;width:90vw;height:130%;translate:-50% 0;transform-origin:50% 0;background:conic-gradient(from 160deg at 50% 0,transparent,#f5f4eb1c 20deg,transparent 40deg);animation:sweep 9s ease-in-out infinite alternate;will-change:transform}
+@keyframes sweep{from{transform:rotate(-16deg)}to{transform:rotate(16deg)}}
+.cine-bar{position:absolute;left:0;right:0;height:50%;background:#000;z-index:9;pointer-events:none;transition:transform 1.1s cubic-bezier(.76,0,.24,1)}
+.cine-bar.top{top:0}.cine-bar.bottom{bottom:0}
+.cine.play .cine-bar.top{transform:translateY(calc(14px - 100%))}.cine.play .cine-bar.bottom{transform:translateY(calc(100% - 14px))}
+@media(max-width:1000px){
+.hero.cine{min-height:940px}
+.cine-name{top:70px;font-size:31vw}
+.cine .hero-visual .live-hero{bottom:310px;width:min(96vw,520px)}
+.cine .hero-headline{bottom:180px;font-size:clamp(24px,7vw,40px)}
+.cine .hero-intro{left:4vw;right:4vw;bottom:100px;max-width:none}
+.cine .hero-actions{left:4vw;right:auto;bottom:34px;justify-content:flex-start}}
+@media(prefers-reduced-motion:reduce){.cine.play .cine-l{animation:none;opacity:1}.cine-beam,.cine-l b{animation:none!important}.cine-bar{display:none}}
+.cine .hero-visual-glow{display:none}
+.hero.cine.is-offscreen .cine-beam{animation-play-state:paused}
+/* intro text: its own card, stacked above the buttons */
+.cine .hero-intro{box-sizing:border-box;padding:16px 18px;border-left:4px solid #cbff35;border-radius:0 14px 14px 0;background:#0b0d09eb;color:#f5f4eb;font-size:15px;line-height:1.65;text-shadow:none}
+.cine .hero-intro strong{color:#cbff35}
+@media(min-width:1001px){
+.cine .hero-actions{width:230px;flex-direction:column;align-items:stretch;flex-wrap:nowrap}
+.cine .hero-intro{bottom:196px;width:300px;max-width:300px}}
+.hero.cine .hero-intro{display:none}

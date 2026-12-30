@@ -1,0 +1,77 @@
+.hero-figure,img[src$="sameep-avatar.webp"]{object-fit:contain!important;object-position:center bottom!important;-webkit-mask-image:none!important;mask-image:none!important;clip-path:none!important;filter:drop-shadow(0 24px 34px rgba(0,0,0,.55)) drop-shadow(-10px 0 28px rgba(203,255,53,.14))}
+
+/* services: cursor spotlight, tilt, tidy chips */
+.service-card{position:relative;overflow:hidden;isolation:isolate;display:flex;flex-direction:column;translate:0 0;transition:translate .35s,border-color .35s,box-shadow .35s,opacity .6s,transform .2s}
+.service-card::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(380px circle at var(--mx,50%) var(--my,0%),rgba(203,255,53,.17),transparent 65%);opacity:0;transition:opacity .35s}
+.service-card:hover{translate:0 -10px;border-color:rgba(203,255,53,.55)!important;box-shadow:0 26px 60px rgba(0,0,0,.4)}
+.service-card:hover::after{opacity:1}
+.service-chips{padding-right:54px;flex-wrap:wrap;gap:8px}
+
+/* selected work: richer cards, rotation untouched */
+.orbit-card-inner{box-shadow:0 30px 70px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.14)}
+.orbit-card-inner::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(115deg,transparent 38%,rgba(255,255,255,.11) 49%,transparent 60%);background-size:260% 100%;animation:sheen 6s ease-in-out infinite}
+@keyframes sheen{0%,55%{background-position:120% 0}100%{background-position:-60% 0}}
+.orbit-stage-glow{animation:breathe 5s ease-in-out infinite alternate}
+@keyframes breathe{to{opacity:.55;scale:1.12}}
+.media-slot{display:none!important}
+.orbit-control{transition:scale .25s,box-shadow .25s}
+.orbit-control:hover{scale:1.14;box-shadow:0 0 28px rgba(203,255,53,.45)}
+
+/* journey: line stays behind the text */
+.timeline{position:relative;isolation:isolate}
+.timeline-svg,.timeline-track,.timeline-progress{z-index:0}
+.timeline-item,.timeline-node{position:relative;z-index:2}
+.timeline-item>:not(.timeline-node){background-color:#f2f3ea;border-radius:0 18px 18px 0;transition:translate .35s,box-shadow .35s}
+.timeline-item:hover>:not(.timeline-node){translate:8px 0;box-shadow:0 18px 40px rgba(60,75,20,.14)}
+@media(prefers-reduced-motion:reduce){.orbit-card-inner::after,.orbit-stage-glow{animation:none}}
+
+/* about arrival: grounded avatar, floor light, breathing wordmark */
+.about-arrival img{--px:0;--py:0;bottom:6%!important;height:89%!important;translate:calc(var(--px)*14px) 0;rotate:y calc(var(--px)*7deg);filter:drop-shadow(0 18px 22px rgba(0,0,0,.6)) drop-shadow(0 0 26px rgba(203,255,53,.13))!important}
+.arrival-floor{position:absolute;z-index:1;left:50%;bottom:2.5%;width:min(460px,70%);height:9%;translate:-50% 0;border-radius:50%;background:radial-gradient(ellipse 28% 32% at 50% 50%,rgba(0,0,0,.85),transparent 100%),radial-gradient(ellipse at center,rgba(203,255,53,.24),transparent 68%);border-bottom:1px solid rgba(203,255,53,.28)}
+.about-arrival.arrival-active .about-arrival-word{animation:arrival-word-stretch 1.35s cubic-bezier(.16,.78,.22,1) both,word-breathe 3.6s ease-in-out 1.35s infinite alternate}
+@keyframes word-breathe{from{scale:1 1}to{scale:1.12 .94;letter-spacing:.01em}}
+@media(prefers-reduced-motion:reduce){.about-arrival.arrival-active .about-arrival-word{animation:none}}
+
+/* smoothness */
+.is-offscreen,.is-offscreen *,.is-offscreen *::before,.is-offscreen *::after{animation-play-state:paused!important}
+a,button{transition-timing-function:cubic-bezier(.22,.8,.24,1)}
+
+/* live portrait hero */
+.hero-visual>.float-panel,.hero-visual>.hero-stamp{display:none!important}
+.live-hero{position:absolute;z-index:6;left:50%;top:50%;translate:-50% -50%;width:min(100%,640px,82vh);aspect-ratio:1/1}
+.live-hero canvas{position:absolute;left:8%;bottom:6%;width:84%;height:auto;-webkit-mask-image:linear-gradient(#000 88%,transparent),linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(#000 88%,transparent),linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);-webkit-mask-composite:source-in;mask-composite:intersect;filter:drop-shadow(0 20px 28px rgba(0,0,0,.55))}
+.live-ring{position:absolute;inset:8%;border:1px dashed rgba(203,255,53,.3);border-radius:50%;animation:spin 40s linear infinite}
+@keyframes spin{to{rotate:1turn}}
+.live-chip{position:absolute;z-index:2;left:var(--x);top:var(--y);translate:-50% -50%;padding:11px 18px;border:1px solid rgba(203,255,53,.28);border-radius:99px;background:rgba(16,19,13,.86);color:#f2f3ea;font-weight:700;font-size:13px;line-height:1.25;text-align:center;white-space:nowrap;transition:scale .45s cubic-bezier(.3,1.8,.5,1),background .25s,color .25s,box-shadow .25s}
+.live-chip small{display:block;font-weight:500;font-size:10px;opacity:.7}
+.live-chip.on{z-index:3;scale:1.24;background:#cbff35;color:#11140c;box-shadow:0 0 0 7px rgba(203,255,53,.14),0 14px 40px rgba(203,255,53,.35);animation:wiggle .6s ease}
+.live-chip.on::before,.live-chip.on::after{content:"✦";position:absolute;color:#cbff35;font-size:20px;animation:twinkle .9s ease-in-out infinite alternate}
+.live-chip.on::before{left:-12px;top:-18px}.live-chip.on::after{right:-12px;bottom:-18px;animation-delay:-.45s}
+@keyframes wiggle{25%{rotate:-6deg}55%{rotate:5deg}80%{rotate:-2deg}}
+@keyframes twinkle{from{scale:.5;opacity:.4;rotate:0deg}to{scale:1.3;opacity:1;rotate:90deg}}
+@media(max-width:900px){.live-hero{width:min(100%,520px)}.live-chip{font-size:10px;padding:8px 11px}.live-chip small{font-size:8px}}
+@media(prefers-reduced-motion:reduce){.live-ring,.live-chip.on,.live-chip.on::before,.live-chip.on::after{animation:none}}
+
+/* selected work ring */
+.ring-off{display:none!important}
+.ring3d{position:relative;left:50%;translate:-50% 0;width:100vw;height:clamp(300px,62vh,620px);background:radial-gradient(ellipse 45% 12% at 50% 88%,rgba(203,255,53,.16),transparent 100%)}
+.ring3d canvas{display:block;cursor:grab;touch-action:pan-y}.ring3d canvas:active{cursor:grabbing}
+.ring-btn{position:absolute;top:50%;translate:0 -50%;width:52px;height:52px;border-radius:50%;border:1px solid rgba(203,255,53,.35);background:rgba(14,17,11,.8);color:#f2f3ea;font-size:20px;cursor:pointer;transition:background .25s,color .25s}
+.ring-btn:hover{background:#cbff35;color:#11140c}.ring-btn.prev{left:4%}.ring-btn.next{right:4%}
+.ring-hint{position:absolute;bottom:4px;width:100%;text-align:center;font-size:12px;color:#8f9486;pointer-events:none}
+.work-section .active-project-copy h3{font-size:clamp(34px,6vw,84px);line-height:1;letter-spacing:-.03em;margin:10px 0 14px}
+.work-section .active-project-copy p{font-size:17px}
+
+
+/* V16 requested refinements: a broader, bolder journey pipe and wheel-only ring control. */
+.timeline-svg{left:-8%!important;width:116%!important}
+.timeline-track{stroke-width:9!important;stroke:rgba(139,169,27,.22)!important}
+.timeline-progress{stroke-width:12!important;filter:drop-shadow(0 0 5px rgba(139,169,27,.5)) drop-shadow(0 0 15px rgba(139,169,27,.24))!important}
+.timeline-item>div{border-left-width:4px!important}
+.ring3d canvas{cursor:pointer!important;touch-action:pan-y}
+.ring-hint{font-size:12px;letter-spacing:.045em;color:#c3c8b5}
+@media(max-width:800px){
+  .timeline-svg{left:-5%!important;width:112%!important}
+  .timeline-track{stroke-width:7!important}
+  .timeline-progress{stroke-width:9!important}
+}

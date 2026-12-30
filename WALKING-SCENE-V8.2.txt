@@ -1,0 +1,8 @@
+V8.2 — closing crowd scene update
+
+Only the closing-scene crowd markup and its appended CSS were changed. All other V8 sections, interactions, content, project assets, and the existing central standing portrait are retained.
+
+The previous single panoramic strip moving as a front/back pair has been replaced by separate transparent pedestrian-group layers. Each group uses a different crop from the illustrated crowd artwork, with staggered timing, independent speeds, opposite travel directions, and separate depth/scale/opacity settings. The central portrait remains stationary and above the rear crowd layers, with foreground pedestrians crossing in front for depth.
+
+Run locally as before: python -m http.server 8000
+Open http://localhost:8000

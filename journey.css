@@ -1,0 +1,9 @@
+/* Longer, wider snake: tiles spaced far apart and alternating sides */
+.story-section .timeline{min-height:0;justify-content:flex-start;gap:48vh;padding:4vh 0 24vh}
+.story-section .timeline-item:nth-of-type(even){align-self:flex-end}
+.story-section .timeline-item:nth-of-type(odd){align-self:flex-start}
+.story-section .timeline-svg{left:0!important;top:0!important;width:100%!important;height:100%!important}
+.story-section .timeline-progress{filter:none!important}
+.journey-head{fill:#cbff35;stroke:#5f7511;stroke-width:4}
+@media(min-width:901px){.story-section,.story-layout{overflow:visible}.story-section .story-left{position:sticky;top:130px;align-self:start}}
+@media(max-width:600px){.story-section .timeline{gap:34vh}.story-section .timeline-item{max-width:88%}}

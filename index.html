@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10110e">
+  <meta name="description" content="SAMEEP STUDIO — AI video creator, editor and creative developer. Ideas made impossible to ignore.">
+  <meta property="og:title" content="SAMEEP STUDIO — Ideas made impossible to ignore.">
+  <meta property="og:description" content="AI ads, UGC videos, editing and creative websites. Chandigarh, India · Available worldwide.">
+  <meta property="og:type" content="website">
+  <title>SAMEEP STUDIO — Ideas made impossible to ignore.</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script defer src="script.js"></script>
+  <link rel="stylesheet" href="polish.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&display=swap">
+  <link rel="stylesheet" href="hero-cine.css">
+  <link rel="stylesheet" href="journey.css">
+  <link rel="stylesheet" href="finish.css">
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="svg-library" aria-hidden="true">
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="m14 18-6-6 6-6M8 12h12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="m10 18 6-6-6-6m6 6H4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m18 6-12 12M6 6l12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-location" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="10" r="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3 12h18M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3Z" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 7v5l3.5 2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="i-film" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M7 4v16M17 4v16M3 9h4m-4 6h4m10-6h4m-4 6h4" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+    <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="m12 3 1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7L12 3Zm7 12 .8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="6" cy="18" r="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m8.2 8.2 12 12M8.2 15.8l12-12M14 12l6-6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 8-5 4 5 4m8-8 5 4-5 4m-2-11-4 14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5m-18 5 9 5 9-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-graduate" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5L2 9Zm4 2.5v5c3.5 3 8.5 3 12 0v-5M22 9v7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="m12 3 9 5v8l-9 5-9-5V8l9-5Zm0 0v10m9-5-9 5-9-5m9 5v8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="i-audio" viewBox="0 0 24 24"><path d="M3 10v4m4-7v10m4-14v18m4-14v10m4-13v16m3-10v4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-social" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M5 9v10M5 5v.1M10 19v-6c0-2 1.2-3.2 3.1-3.2S16 11 16 13v6m-6 0V10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><rect x="3" y="3" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6m0-6-9 9M18 13v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-pointer" viewBox="0 0 24 24"><path d="m5 3 14 10-7 1-3 7L5 3Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  </svg>
+
+  <div class="scroll-progress"></div>
+  <div class="custom-cursor" aria-hidden="true"><span></span></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="SAMEEP STUDIO home">
+      <span class="brand-symbol" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M35.8 7.2c-3.1-2.1-7-3.2-11.7-3.2C13.5 4 6.5 9.4 6.5 17c0 5.7 3.5 8.7 12.9 11.1l6.8 1.8c3.3.9 4.6 1.8 4.6 3.5 0 2.2-2.5 3.7-6.4 3.7-4.7 0-9.2-1.8-13.4-5.4L5 39.1c5.1 4.3 11.2 6.4 18.4 6.4 10.9 0 18.1-5.4 18.1-13.5 0-5.9-3.6-9.1-12-11.3l-7.4-1.9c-3.7-.9-5.1-1.8-5.1-3.4 0-1.9 2.1-3.3 5.5-3.3 3.8 0 7.3 1.2 10.5 3.6l2.8-8.5Z"/></svg></span>
+      <span class="brand-type"><strong>SAMEEP</strong><small>STUDIO</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#home" class="nav-active">Home<i></i></a><a href="#work">Work<i></i></a><a href="#skills">Skills<i></i></a><a href="#about">About<i></i></a><a href="#story">Journey<i></i></a><a href="#services">Services<i></i></a><a href="#tools">Tools<i></i></a><a href="#contact">Contact<i></i></a>
+    </nav>
+    <a class="header-cta" href="#contact">Let's work <svg class="icon"><use href="#i-arrow-up-right"/></svg></a>
+    <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false"><svg class="icon"><use href="#i-menu"/></svg></button>
+  </header>
+
+  <main>
+    <section class="hero cine" id="home">
+      <div class="cine-beam" aria-hidden="true"></div><div class="cine-light" aria-hidden="true"></div>
+      <div class="cine-name" role="img" aria-label="SAMEEP"><span class="cine-l" style="--i:0" aria-hidden="true"><b>S</b></span><span class="cine-l" style="--i:1" aria-hidden="true"><b>A</b></span><span class="cine-l" style="--i:2" aria-hidden="true"><b>M</b></span><span class="cine-l" style="--i:3" aria-hidden="true"><b>E</b></span><span class="cine-l" style="--i:4" aria-hidden="true"><b>E</b></span><span class="cine-l" style="--i:5" aria-hidden="true"><b>P</b></span></div>
+      <div class="cine-bar top" aria-hidden="true"></div><div class="cine-bar bottom" aria-hidden="true"></div>
+      <div class="hero-grid"></div><div class="hero-noise"></div>
+      <div class="hero-topline"><span>INDEPENDENT CREATIVE STUDIO</span><span>CHANDIGARH, INDIA <i></i> WORLDWIDE</span></div>
+      <div class="hero-copy">
+        <div class="hero-kicker"><span class="live-dot"></span> AI VIDEO CREATOR <b>·</b> EDITOR <b>·</b> CREATIVE DEVELOPER</div>
+        <h1 class="hero-headline">
+          <span class="headline-line">IDEAS DON'T</span><span class="headline-line">SELL <em>THEMSELVES.</em></span>
+          <span class="headline-line lime-line">I MAKE THEM</span><span class="headline-line lime-line">IMPOSSIBLE TO <i>IGNORE.</i></span>
+        </h1>
+        <p class="hero-intro">I'm Sameep. I turn ambitious ideas into <strong>scroll-stopping visuals</strong> and digital experiences for brands around the world.</p>
+        <div class="hero-actions">
+          <a class="button button-light" href="#work">Explore my work <svg class="icon"><use href="#i-arrow-up-right"/></svg></a>
+          <a class="button button-ghost" href="#contact">Have a project? <svg class="icon"><use href="#i-arrow-up-right"/></svg></a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Stylised portrait of Sameep">
+        <div class="hero-visual-glow"></div><div class="hero-orbit"><span class="orbit-point orbit-point-a"></span><span class="orbit-point orbit-point-b"></span><span class="orbit-label">MAKE IT MATTER · MAKE IT MOVE · </span></div>
+        <div class="live-hero">
+          <div class="live-ring" aria-hidden="true"></div>
+          <canvas width="1312" height="1199" role="img" aria-label="Portrait of Sameep whose eyes and head follow your pointer"></canvas>
+          <a class="live-chip" href="#services" style="--x:12%;--y:19%">AI commercials<small>&amp; product ads</small></a>
+          <a class="live-chip" href="#services" style="--x:88%;--y:19%">AI UGC<small>videos</small></a>
+          <a class="live-chip" href="#services" style="--x:92%;--y:66%">Video editing<small>reels &amp; shorts</small></a>
+          <a class="live-chip" href="#services" style="--x:8%;--y:66%">Creative websites<small>for businesses</small></a>
+        </div>
+        <div class="float-panel panel-a"><span class="panel-icon"><svg class="icon"><use href="#i-film"/></svg></span><div><small>CREATIVE OUTPUT</small><b>AI FILM / 01</b></div><span class="panel-live">LIVE</span></div>
+        <div class="float-panel panel-b"><span class="panel-icon"><svg class="icon"><use href="#i-box"/></svg></span><div><small>BUILT IN</small><b>3D + AI WORKFLOW</b></div></div>
+        <div class="hero-stamp"><span>CREATING</span><b>WITHOUT<br>THE USUAL.</b><i>✳</i></div>
+      </div>
+      <div class="hero-meta">
+        <div class="meta-cell"><span class="meta-icon"><svg class="icon"><use href="#i-location"/></svg></span><div><small>BASED IN</small><b>Chandigarh, India</b></div></div>
+        <div class="meta-cell"><span class="meta-icon"><svg class="icon"><use href="#i-globe"/></svg></span><div><small>WORKING WITH</small><b>Brands worldwide</b></div></div>
+        <div class="meta-cell"><span class="meta-icon"><svg class="icon"><use href="#i-clock"/></svg></span><div><small>EXPERIENCE</small><b>1+ year in AI ads &amp; content</b></div></div>
+      </div>
+      <a class="scroll-cue" href="#story"><span>SCROLL TO EXPLORE</span><i><svg class="icon"><use href="#i-arrow-down"/></svg></i></a>
+      <div class="hero-bottom-note"><span>INDEPENDENT BY DESIGN</span><span>01 — 07</span></div>
+    </section>
+
+    <section class="ticker" aria-label="Creative capabilities"><div class="ticker-track"><div class="ticker-set"><span>MAKE IT LOOK</span><b>✳</b><span>MAKE IT FEEL</span><b>✳</b><span>MAKE IT MATTER</span><b>✳</b><span>AI × CREATIVITY</span><b>✳</b></div><div class="ticker-set" aria-hidden="true"><span>MAKE IT LOOK</span><b>✳</b><span>MAKE IT FEEL</span><b>✳</b><span>MAKE IT MATTER</span><b>✳</b><span>AI × CREATIVITY</span><b>✳</b></div></div></section>
+
+    <section class="work-section section-pad" id="work">
+      <div class="work-top"><div class="section-heading reveal"><div class="eyebrow"><span>01</span><i></i>A FEW THINGS I'VE MADE</div><h2>Selected work<span class="lime-dot">.</span></h2><p class="section-lead">A growing collection of client work and creative concepts. More pieces are on the way.</p></div>
+        <div class="work-filter" role="group" aria-label="Filter projects"><button class="filter-active" data-filter="All">All <span>08</span></button><button data-filter="Client">Client work <span>02</span></button><button data-filter="Concept">Concepts <span>06</span></button></div>
+      </div>
+      <div class="orbit-stage">
+        <div class="orbit-stage-grid"></div><div class="orbit-stage-glow"></div>
+        <div class="orbit-caption orbit-caption-left"><span>HOVER + SCROLL</span><span>TO ROTATE</span><small>DRAG / SWIPE ON TOUCH</small></div>
+        <button class="orbit-control orbit-prev" type="button" aria-label="Previous project"><svg class="icon"><use href="#i-arrow-left"/></svg></button>
+        <div class="orbit-perspective"><div class="orbit-ring"></div></div>
+        <button class="orbit-control orbit-next" type="button" aria-label="Next project"><svg class="icon"><use href="#i-arrow-right"/></svg></button>
+        <div class="orbit-caption orbit-caption-right"><span class="orbit-current">01</span><i></i><span class="orbit-total">08</span></div>
+        <div class="orbit-hint"><svg class="icon"><use href="#i-pointer"/></svg> Hover here and use your mouse wheel · click the front card for details</div>
+      </div>
+      <div class="work-bottom"><div class="active-project-copy" aria-live="polite"><span class="active-kicker">CREATIVE CONCEPT <i></i> AI UGC</span><h3>SONIQ Earbuds</h3><p>A product-first UGC direction for next-gen audio.</p></div><div class="work-controls"><div class="work-pagination"></div><button class="all-work-link" type="button">Open selected project <svg class="icon"><use href="#i-arrow-up-right"/></svg></button></div></div>
+      <p class="concept-note"><span>NOTE</span> Concept projects are self-initiated creative explorations, not commissioned campaigns. Client projects are labelled separately.</p>
+    </section>
+
+    <div class="gap-band" aria-hidden="true"><div class="band-row a"><div><span>AI commercials</span><i>✳</i><span>UGC videos</span><i>✳</i><span>Video editing</span><i>✳</i><span>AI commercials</span><i>✳</i><span>UGC videos</span><i>✳</i><span>Video editing</span><i>✳</i></div><div><span>AI commercials</span><i>✳</i><span>UGC videos</span><i>✳</i><span>Video editing</span><i>✳</i><span>AI commercials</span><i>✳</i><span>UGC videos</span><i>✳</i><span>Video editing</span><i>✳</i></div></div><div class="band-row b"><div><span>Creative websites</span><i>✳</i><span>Product ads</span><i>✳</i><span>Reels and shorts</span><i>✳</i><span>Creative websites</span><i>✳</i><span>Product ads</span><i>✳</i><span>Reels and shorts</span><i>✳</i></div><div><span>Creative websites</span><i>✳</i><span>Product ads</span><i>✳</i><span>Reels and shorts</span><i>✳</i><span>Creative websites</span><i>✳</i><span>Product ads</span><i>✳</i><span>Reels and shorts</span><i>✳</i></div></div></div>
+
+    <section class="skills-drop-section section-pad" id="skills">
+      <div class="skills-drop-heading">
+        <div class="skills-drop-intro reveal">
+          <div class="eyebrow"><span>02</span><i></i>THE TECHNICAL SIDE</div>
+          <h2>THINGS I’M<br><em>GOOD AT.</em></h2>
+          <p>Code, creative software, AI models and production tools—all the pieces I bring together to shape an idea from first prompt to final frame.</p>
+        </div>
+        <div class="skills-drop-note reveal">
+          <span class="skills-note-index">34 SKILLS / TWO PASSES</span>
+          <strong>Scroll in. Fall through.</strong>
+        </div>
+      </div>
+
+      <div class="skills-drop-sequence">
+      <div class="skills-drop-stage" aria-label="Technical skills surrounding an animated portrait of Sameep">
+        <div class="skill-rail skill-rail-left" aria-label="Programming and frontend skills">
+          <div class="skill-track" id="skill-track-left"></div>
+        </div>
+        <div class="skills-center-tunnel">
+          <div class="tunnel-backdrop"></div>
+          <div class="tunnel-line tunnel-line-one"></div>
+          <div class="tunnel-line tunnel-line-two"></div>
+          <div class="tunnel-glow"></div>
+          <div class="falling-character-track" aria-hidden="false">
+            <img class="falling-character-depth falling-depth-back" src="assets/sameep-falling-character.webp" alt="" aria-hidden="true" draggable="false">
+            <img class="falling-character-depth falling-depth-front" src="assets/sameep-falling-character.webp" alt="" aria-hidden="true" draggable="false">
+            <img class="falling-character" src="assets/sameep-falling-character.webp" alt="Sameep falling through the skills tunnel" draggable="false">
+            <span class="falling-rotate-hint" aria-hidden="true">Move your mouse to turn me around</span>
+          </div>
+          <div class="falling-trail" aria-hidden="true"></div>
+        </div>
+        <div class="skill-rail skill-rail-right" aria-label="AI, automation and development tools">
+          <div class="skill-track" id="skill-track-right"></div>
+        </div>
+      </div>
+      </div>
+
+      <div class="skills-drop-footer">
+        <span><i></i> TECHNICAL SKILLS &amp; WORKING KNOWLEDGE</span>
+        <span>34 SKILLS · TWO PASSES · SCROLL TO DESCEND</span>
+      </div>
+    </section>
+
+    <section class="about-section section-pad" id="about">
+      <div class="about-arrival reveal" aria-label="Sameep standing at the centre of the portfolio after the skills sequence">
+        <span class="about-arrival-kicker">THE PERSON BEHIND THE PIXELS</span>
+        <span class="about-arrival-word" aria-hidden="true">SAMEEP</span>
+        <span class="about-arrival-vertical" aria-hidden="true">INDEPENDENT CREATIVE · CHANDIGARH</span>
+        <span class="arrival-floor" aria-hidden="true"></span>
+        <img src="assets/sameep-avatar.webp" alt="Sameep standing, founder of SAMEEP STUDIO" loading="lazy" decoding="async">
+        <span class="arrival-flash-scan" aria-hidden="true"></span>
+        <span class="about-arrival-caption">ONE PERSON. A LOT OF IDEAS. <b>S / S</b></span>
+        <span class="about-arrival-cross" aria-hidden="true">✳</span>
+      </div>
+      <div class="about-copy reveal"><div class="eyebrow"><span>03</span><i></i>A PERSON, NOT AN AGENCY</div><h2>Hey, I'm<br><em>Sameep.</em></h2><p class="about-big">I’m a 22-year-old AI video creator, editor and creative developer based in Chandigarh, with a B.Tech in Computer Science.</p><p class="about-small">For 1+ year, I’ve been experimenting with AI-driven ads and content creation—bringing together visual storytelling, editing and 3D to help ideas take shape. I’ve collaborated with clients in different parts of the world, and I’m building SAMEEP STUDIO as my independent creative practice.</p>
+        <div class="about-facts"><div><svg class="icon"><use href="#i-graduate"/></svg><span><small>EDUCATION</small><b>B.Tech · Computer Science</b></span></div><div><svg class="icon"><use href="#i-globe"/></svg><span><small>COLLABORATIONS</small><b>India · Poland · Dubai · Albania</b></span></div><div><svg class="icon"><use href="#i-layers"/></svg><span><small>APPROACH</small><b>One-to-one, hands-on</b></span></div></div>
+        <a class="text-link" href="#contact">Let's talk about your idea <svg class="icon"><use href="#i-arrow-up-right"/></svg></a>
+      </div>
+    </section>
+
+    <section class="story-section section-pad" id="story">
+      <div class="section-heading reveal"><div class="eyebrow"><span>04</span><i></i>A LITTLE ABOUT THE JOURNEY</div><h2>Curiosity turned<br><span>into a craft.</span></h2><p class="section-lead">I’m a creator who enjoys making technology feel human—and making ideas look like something people want to stop for.</p></div>
+      <div class="story-layout">
+        <div class="story-left reveal"><p class="story-quote">“The best work happens when a good idea meets a visual people <em>can't scroll past.</em>”</p><p class="story-note">From learning how things work to building visual stories with AI, editing and 3D, the process has always been about experimenting, improving and making something memorable.</p><a class="text-link" href="#about">More about me <svg class="icon"><use href="#i-arrow-up-right"/></svg></a></div>
+        <div class="timeline">
+          <svg class="timeline-svg" viewBox="0 0 520 650" preserveAspectRatio="none" aria-hidden="true"><path class="timeline-track" d="M 285 0 C 75 65, 430 160, 245 245 S 65 390, 260 470 S 390 560, 210 650"/><path class="timeline-progress" d="M 285 0 C 75 65, 430 160, 245 245 S 65 390, 260 470 S 390 560, 210 650"/></svg>
+          <div class="timeline-item item-one"><span class="timeline-node">01</span><div><small>THE FOUNDATION</small><b>B.Tech CSE graduate</b><p>A technical foundation, with a curiosity for how things work—and how they can be made better.</p></div></div>
+          <div class="timeline-item item-two"><span class="timeline-node">02</span><div><small>THE EXPERIMENTS</small><b>AI ads &amp; visual storytelling</b><p>Exploring how generative tools, editing and a strong visual idea come together.</p></div></div>
+          <div class="timeline-item item-three"><span class="timeline-node">03</span><div><small>THE COLLABORATIONS</small><b>Creative work across borders</b><p>Collaborated with clients in Poland, Dubai, India and Albania.</p></div></div>
+          <div class="timeline-item item-four"><span class="timeline-node">04</span><div><small>WHAT'S NEXT</small><b>SAMEEP STUDIO</b><p>Growing an independent creative practice around video, design and technology.</p></div></div>
+        </div>
+      </div>
+      <div class="story-footnote"><span>02 / ALWAYS LEARNING</span><span>THE STORY IS STILL BEING WRITTEN <svg class="icon"><use href="#i-arrow-down"/></svg></span></div>
+    </section>
+
+    <section class="services-section section-pad" id="services">
+      <div class="section-heading services-heading reveal"><div class="eyebrow"><span>05</span><i></i>WHAT I CAN HELP YOU CREATE</div><h2>Creative work.<br><span>Real-world impact.</span></h2><p class="section-lead">One creative partner, from the first rough idea to the final frame—or the final pixel.</p></div>
+      <div class="services-grid">
+        <article class="service-card"><div class="service-card-head"><span>01 / 04</span><svg class="icon"><use href="#i-film"/></svg></div><div class="service-card-title"><h3>AI commercials<br><em>&amp; product ads</em></h3></div><p>High-impact product films and brand commercials—from the first visual idea to the final cut.</p><div class="service-chips"><span>Product films</span><span>Brand ads</span><span>Campaign visuals</span></div><a href="#contact" class="service-arrow" aria-label="Enquire about AI commercials"><svg class="icon"><use href="#i-arrow-up-right"/></svg></a><div class="service-card-glow"></div></article>
+        <article class="service-card"><div class="service-card-head"><span>02 / 04</span><svg class="icon"><use href="#i-sparkles"/></svg></div><div class="service-card-title"><h3>AI UGC<br><em>videos</em></h3></div><p>Creator-style product videos designed to feel native to social feeds and give products a story.</p><div class="service-chips"><span>Unboxing</span><span>Creator-style</span><span>Social ads</span></div><a href="#contact" class="service-arrow" aria-label="Enquire about AI UGC videos"><svg class="icon"><use href="#i-arrow-up-right"/></svg></a><div class="service-card-glow"></div></article>
+        <article class="service-card"><div class="service-card-head"><span>03 / 04</span><svg class="icon"><use href="#i-scissors"/></svg></div><div class="service-card-title"><h3>Video<br><em>editing</em></h3></div><p>Reels, Shorts and promotional videos shaped with pace, sound, motion and a clear narrative.</p><div class="service-chips"><span>Reels &amp; Shorts</span><span>Sound design</span><span>Motion edits</span></div><a href="#contact" class="service-arrow" aria-label="Enquire about video editing"><svg class="icon"><use href="#i-arrow-up-right"/></svg></a><div class="service-card-glow"></div></article>
+        <article class="service-card"><div class="service-card-head"><span>04 / 04</span><svg class="icon"><use href="#i-code"/></svg></div><div class="service-card-title"><h3>Creative websites<br><em>for businesses</em></h3></div><p>Designed-and-built digital homes for brands: complete business websites, focused landing pages and portfolio or brand sites.</p><div class="service-chips"><span>Business websites</span><span>Landing pages</span><span>Portfolio sites</span></div><a href="#contact" class="service-arrow" aria-label="Enquire about creative websites"><svg class="icon"><use href="#i-arrow-up-right"/></svg></a><div class="service-card-glow"></div></article>
+      </div>
+      <div class="services-foot reveal"><span>FROM ONE-OFF ASSETS TO FULL CREATIVE BUILDS</span><a href="#contact">Let's make something <svg class="icon"><use href="#i-arrow-up-right"/></svg></a></div>
+    </section>
+
+    <section class="tools-section section-pad" id="tools">
+      <div class="tools-intro reveal"><div class="eyebrow"><span>06</span><i></i>THE CREATIVE TOOLKIT</div><h2>Tools are the<br><span>medium. Ideas are</span><br>the point.</h2><p>My workflow combines AI generation, audio, editing, 3D and creative problem-solving. The tool changes with the story.</p></div>
+      <div class="tools-board">
+        <div class="tool-group reveal"><div class="tool-group-head"><span class="tool-icon"><svg class="icon"><use href="#i-sparkles"/></svg></span><div><small>01 / WORKFLOW</small><b>Video generation</b></div></div><div class="tool-list"><span class="tool-pill"><i class="tool-pill-icon">KL</i>Kling AI</span><span class="tool-pill"><i class="tool-pill-icon">HF</i>Higgsfield</span><span class="tool-pill"><i class="tool-pill-icon">GF</i>Google Flow</span><span class="tool-pill"><i class="tool-pill-icon">RW</i>Runway</span></div></div>
+        <div class="tool-group reveal"><div class="tool-group-head"><span class="tool-icon"><svg class="icon"><use href="#i-audio"/></svg></span><div><small>02 / WORKFLOW</small><b>Audio &amp; voice</b></div></div><div class="tool-list"><span class="tool-pill"><i class="tool-pill-icon">11</i>ElevenLabs</span><span class="tool-pill"><i class="tool-pill-icon">AI</i>Google AI Studio</span></div></div>
+        <div class="tool-group reveal"><div class="tool-group-head"><span class="tool-icon"><svg class="icon"><use href="#i-film"/></svg></span><div><small>03 / WORKFLOW</small><b>Editing &amp; post</b></div></div><div class="tool-list"><span class="tool-pill"><i class="tool-pill-icon">DR</i>DaVinci Resolve</span><span class="tool-pill"><i class="tool-pill-icon">CC</i>CapCut</span><span class="tool-pill"><i class="tool-pill-icon">CL</i>Clipchamp</span></div></div>
+        <div class="tool-group reveal"><div class="tool-group-head"><span class="tool-icon"><svg class="icon"><use href="#i-box"/></svg></span><div><small>04 / WORKFLOW</small><b>3D &amp; creative AI</b></div></div><div class="tool-list"><span class="tool-pill"><i class="tool-pill-icon">BL</i>Blender</span><span class="tool-pill"><i class="tool-pill-icon">GPT</i>ChatGPT</span><span class="tool-pill"><i class="tool-pill-icon">CL</i>Claude</span><span class="tool-pill"><i class="tool-pill-icon">GE</i>Gemini</span><span class="tool-pill"><i class="tool-pill-icon">PX</i>Perplexity</span></div></div>
+      </div>
+    </section>
+
+    <section class="contact-section section-pad" id="contact">
+      <div class="contact-top reveal"><div class="eyebrow"><span>07</span><i></i>HAVE SOMETHING IN MIND?</div><h2>Let's make<br><span>it matter.</span></h2><p>Have a product to show, a story to tell or a digital presence to build? Tell me what you're thinking.</p></div>
+      <div class="contact-layout">
+        <div class="contact-details reveal"><a class="contact-email" href="mailto:sameep212@gmail.com">sameep212@gmail.com <svg class="icon"><use href="#i-arrow-up-right"/></svg></a><div class="contact-availability"><span class="live-dot"></span> OPEN TO SELECT PROJECTS WORLDWIDE</div>
+          <div class="social-links"><a class="s-fiverr" href="https://www.fiverr.com/s/r397ajr" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-external"/></svg><span><b>Fiverr</b><small>Hire me for a gig</small></span><em>↗</em></a><a class="s-linkedin" href="https://www.linkedin.com/in/sameep-67848b2b6/" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-linkedin"/></svg><span><b>LinkedIn</b><small>Connect with me</small></span><em>↗</em></a><a class="s-insta" href="https://www.instagram.com/_sameep____" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-social"/></svg><span><b>Instagram</b><small>@_sameep____</small></span><em>↗</em></a></div>
+          <p class="contact-response">No automated quotes or checkout. Every project is discussed directly, and pricing is shared after understanding the brief.</p>
+        </div>
+        <form class="brief-form">
+          <div class="form-heading"><span>START A PROJECT</span><span>01 / 04</span></div>
+          <label>Your name<input name="name" placeholder="What should I call you?" required></label>
+          <label>Your email<input name="email" type="email" placeholder="Where can I reach you?" required></label>
+          <div class="form-row"><label>What do you need?<select name="service" required><option value="" disabled selected>Select a service</option><option>AI commercial / product ad</option><option>AI UGC video</option><option>Video editing</option><option>Business website</option><option>Landing page</option><option>Portfolio / brand website</option></select></label>
+          <label>Budget (optional)<select name="budget"><option value="">Not sure yet</option><option>Under $100</option><option>$100–$300</option><option>$300–$700</option><option>$700+</option><option>Let's discuss</option></select></label></div>
+          <label>Tell me about the project<textarea name="brief" rows="4" placeholder="The idea, the goal, the deadline—anything that helps me understand it." required></textarea></label>
+          <button class="button button-lime form-submit" type="submit">Send project brief <svg class="icon"><use href="#i-arrow-up-right"/></svg></button>
+          <p class="form-status" role="status" hidden></p>
+          <p class="form-privacy">This opens your email app with the details filled in. Nothing is stored on this website.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="closing-scene section-pad" aria-label="Closing scene with Sameep standing among a moving crowd">
+      <div class="closing-scene-heading reveal">
+        <div class="eyebrow"><span>08</span><i></i>ONE LAST FRAME</div>
+        <h2>THANKS FOR<br><em>STOPPING BY.</em></h2>
+        <p>Everyone has somewhere to be. I’m taking my own way forward.</p>
+      </div>
+      <div class="crowd-stage" role="img" aria-label="Sameep standing still while an illustrated crowd walks past behind him">
+        <canvas aria-hidden="true"></canvas>
+        <img src="assets/sameep-outro-portrait.png" alt="" decoding="async">
+      </div>
+      <div class="closing-scene-meta"><span>IN A WORLD THAT NEVER STANDS STILL.</span><span>KEEP MAKING THINGS THAT MATTER <i>↗</i></span></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main"><div><a class="brand brand-footer" href="#home"><span class="brand-symbol"><svg viewBox="0 0 48 48"><path d="M35.8 7.2c-3.1-2.1-7-3.2-11.7-3.2C13.5 4 6.5 9.4 6.5 17c0 5.7 3.5 8.7 12.9 11.1l6.8 1.8c3.3.9 4.6 1.8 4.6 3.5 0 2.2-2.5 3.7-6.4 3.7-4.7 0-9.2-1.8-13.4-5.4L5 39.1c5.1 4.3 11.2 6.4 18.4 6.4 10.9 0 18.1-5.4 18.1-13.5 0-5.9-3.6-9.1-12-11.3l-7.4-1.9c-3.7-.9-5.1-1.8-5.1-3.4 0-1.9 2.1-3.3 5.5-3.3 3.8 0 7.3 1.2 10.5 3.6l2.8-8.5Z"/></svg></span><span class="brand-type"><strong>SAMEEP</strong><small>STUDIO</small></span></a><p>Ideas made impossible to ignore.<br>Creative work by Sameep, Chandigarh, India.</p></div>
+      <div class="footer-links"><span>EXPLORE</span><a href="#work">Selected work</a><a href="#services">Services</a><a href="#tools">Creative tools</a><a href="#skills">Technical skills</a><a href="#about">About me</a><a href="#contact">Contact</a></div>
+      <div class="footer-links"><span>ELSEWHERE</span><a href="https://www.fiverr.com/s/r397ajr" target="_blank" rel="noopener noreferrer">Fiverr <svg class="icon"><use href="#i-arrow-up-right"/></svg></a><a href="https://www.linkedin.com/in/sameep-67848b2b6/" target="_blank" rel="noopener noreferrer">LinkedIn <svg class="icon"><use href="#i-arrow-up-right"/></svg></a><a href="https://www.instagram.com/_sameep____" target="_blank" rel="noopener noreferrer">Instagram <svg class="icon"><use href="#i-arrow-up-right"/></svg></a></div>
+      <a class="back-top" href="#home"><svg class="icon"><use href="#i-arrow-up-right"/></svg><span>BACK TO TOP</span></a>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year"></span> SAMEEP STUDIO</span><span>INDEPENDENTLY MADE · CHANDIGARH, INDIA</span><a href="mailto:sameep212@gmail.com">sameep212@gmail.com</a></div>
+    <div class="footer-wordmark" aria-hidden="true">SAMEEP<span>®</span></div>
+  </footer>
+
+  <div class="project-modal-backdrop" hidden>
+    <div class="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" type="button" aria-label="Close project details"><svg class="icon"><use href="#i-close"/></svg></button>
+      <div class="modal-art"><div class="modal-art-grid"></div><div class="modal-art-mark"></div><div class="modal-media-label"><span></span> VIDEO SLOT — READY FOR YOUR FOOTAGE</div></div>
+      <div class="modal-content"><div class="active-kicker modal-kicker"></div><h2 id="modal-title"></h2><p class="modal-description"></p><div class="modal-bottom"><span>PROJECT PREVIEW WILL BE ADDED</span><button type="button">Discuss a similar project <svg class="icon"><use href="#i-arrow-up-right"/></svg></button></div></div>
+    </div>
+  </div>
+  <script src="crowd.js" defer></script>
+  <script src="assets/vendor/three.min.js" defer></script>
+  <script src="assets/vendor/GLTFLoader.js" defer></script>
+  <script src="fall3d.js" defer></script>
+  <script src="polish.js" defer></script>
+  <script src="assets/vendor/lenis.min.js" defer></script>
+  <script src="workring.js" defer></script>
+  <script src="smooth.js" defer></script>
+  <script src="live.js" defer></script>
+  <script src="hero-cine.js" defer></script>
+  <script src="journey.js" defer></script>
+</body>
+</html>

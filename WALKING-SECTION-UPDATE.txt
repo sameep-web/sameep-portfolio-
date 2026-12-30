@@ -1,0 +1,15 @@
+SAMEEP STUDIO — V8 walking-section update
+
+This update is based on the supplied V8 archive.
+
+Changed only:
+- Replaced the repeated single-person walk-cycle cutouts with a continuous, multi-person illustrated crowd layer.
+- Added an animated 9-frame WebP crowd asset, used at two depth planes so some pedestrians pass behind Sameep and a softer/larger layer passes in front.
+- Kept the existing Sameep standing portrait asset and its placement unchanged.
+- Replaced the photographic crowd backdrop with a dark neutral backdrop so the illustrated crowd matches the reference direction.
+
+All other site files and sections are retained from V8. The previous walk-cycle.webp asset remains in the archive but is no longer used by the closing-scene HTML.
+
+To run locally, extract the ZIP and run:
+  python -m http.server 8000
+Then open http://localhost:8000
